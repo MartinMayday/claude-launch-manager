@@ -1,0 +1,47 @@
+{
+  "name": "claude-launch-manager",
+  "version": "1.0.0",
+  "description": "Config-driven launcher for multiple Claude Code instances with router, trace, and PAI integration",
+  "type": "module",
+  "main": "src/generate-launcher.ts",
+  "bin": {
+    "claude-launch-manager": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "bun build src/generate-launcher.ts --outdir dist --target node --format esm",
+    "generate": "bun run src/generate-launcher.ts instances.json launch.sh",
+    "generate:custom": "bun run src/generate-launcher.ts",
+    "prepublishOnly": "bun run build"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "claude-multi",
+    "launcher",
+    "instances",
+    "claude-code-router",
+    "claude-trace",
+    "pai"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "latest",
+    "bun": "latest"
+  },
+  "files": [
+    "src",
+    "dist",
+    "instances.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/claude-launch-manager.git"
+  }
+}

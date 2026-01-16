@@ -1,0 +1,47 @@
+{
+  "instances": {
+    "roboto": {
+      "directory": "~/aos/ROBOTO",
+      "assistantName": "ROBOTO",
+      "assistantColor": "blue",
+      "router": true,
+      "trace": true,
+      "defaultArgs": ["--dangerously-skip-permissions"],
+      "env": {
+        "PAI_DIR": "~/aos/ROBOTO",
+        "DA": "ROBOTO",
+        "DA_COLOR": "blue",
+        "ENGINEER_NAME": "nosrcadmin",
+        "TIME_ZONE": "Denmark/Copenhagen"
+      }
+    },
+    "kai": {
+      "directory": "~/aos/KAI",
+      "assistantName": "KAI",
+      "assistantColor": "cyan",
+      "router": true,
+      "trace": true,
+      "pai": true,
+      "defaultArgs": ["--dangerously-skip-permissions"],
+      "yolo": true
+    },
+    "lucy": {
+      "directory": "~/claude-innercircle-lucy",
+      "assistantName": "LUCY",
+      "assistantColor": "pink",
+      "router": true,
+      "trace": true,
+      "pai": false,
+      "defaultArgs": []
+    },
+    "jarvis": {
+      "directory": "~/claude-innercircle-jarvis",
+      "assistantName": "JARVIS",
+      "assistantColor": "blue",
+      "router": true,
+      "trace": true,
+      "pai": false,
+      "defaultArgs": []
+    }
+  }
+}
