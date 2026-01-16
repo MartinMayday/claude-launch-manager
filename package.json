@@ -42,10 +42,10 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/hmziqrs/claude-launch-manager.git"
+    "url": "https://github.com/MartinMayday/claude-launch-manager.git"
   },
-  "homepage": "https://github.com/hmziqrs/claude-launch-manager#readme",
+  "homepage": "https://github.com/MartinMayday/claude-launch-manager#readme",
   "bugs": {
-    "url": "https://github.com/hmziqrs/claude-launch-manager/issues"
+    "url": "https://github.com/MartinMayday/claude-launch-manager/issues"
   }
 }
